@@ -1,0 +1,18 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "PassOnlyCourseSiteRoleToEC2",
+      "Effect": "Allow",
+      "Action": "iam:PassRole",
+      "Resource": "arn:aws:iam::ACCOUNT_ID:role/course-site-role",
+      "Condition": { "StringEquals": { "iam:PassedToService": "ec2.amazonaws.com" } }
+    },
+    {
+      "Sid": "SeeRolesInConsoleDropdown",
+      "Effect": "Allow",
+      "Action": ["iam:ListInstanceProfiles", "iam:ListRoles"],
+      "Resource": "*"
+    }
+  ]
+}

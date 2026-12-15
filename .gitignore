@@ -1,0 +1,7 @@
+# 照片放 S3，不進儲存庫
+site/photos/*
+!site/photos/.gitkeep
+# 金鑰與本機設定
+.env
+*.pem
+.aws/

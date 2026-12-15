@@ -1,0 +1,10 @@
+{
+  "Rules": [
+    {
+      "ID": "old-photo-versions",
+      "Status": "Enabled",
+      "Filter": { "Prefix": "photos/" },
+      "NoncurrentVersionExpiration": { "NoncurrentDays": 30 }
+    }
+  ]
+}

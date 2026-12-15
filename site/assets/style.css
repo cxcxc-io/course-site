@@ -1,0 +1,9 @@
+body { font-family: "Noto Sans TC", sans-serif; margin: 0; color: #222; }
+header { background: #0b3d91; color: #fff; padding: 16px 24px; }
+header a { color: #fff; text-decoration: none; }
+main { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.card { border: 1px solid #ddd; border-radius: 8px; padding: 16px; }
+table { border-collapse: collapse; width: 100%; }
+td, th { border: 1px solid #ddd; padding: 8px; text-align: left; }
+.photos img { width: 280px; height: 180px; object-fit: cover; margin: 4px; background: #eee; }

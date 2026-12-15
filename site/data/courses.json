@@ -1,0 +1,30 @@
+{
+  "courses": [
+    {
+      "id": "aws-saa",
+      "title": "AWS 解決方案架構師考證班",
+      "summary": "用企業上雲的演進過程學架構，同時準備認證考試。",
+      "page": "aws-saa.html",
+      "sessions": [
+        { "name": "第一梯", "dates": "週六日 12:00–18:00，共三個週末", "mode": "台北實體＋線上直播" }
+      ],
+      "reviews": [
+        { "text": "用生活例子講架構，終於知道每個服務為什麼存在。" }
+      ],
+      "photos": ["photos/aws-saa/class-01.jpg", "photos/aws-saa/class-02.jpg"]
+    },
+    {
+      "id": "gcp-ace",
+      "title": "GCP 雲端工程師實作考證班",
+      "summary": "大量實作 Lab，從帳號管理一路做到 AI 架構。",
+      "page": "gcp-ace.html",
+      "sessions": [
+        { "name": "第一梯", "dates": "週六日 12:00–18:00，共兩個週末", "mode": "台北實體＋線上直播" }
+      ],
+      "reviews": [
+        { "text": "Lab 很多，做完真的敢在公司動手。" }
+      ],
+      "photos": ["photos/gcp-ace/class-01.jpg"]
+    }
+  ]
+}
