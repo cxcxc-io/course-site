@@ -5,7 +5,7 @@
 REPO_URL="https://github.com/cxcxc-io/course-site.git"
 
 set -euxo pipefail
-dnf install -y docker git amazon-cloudwatch-agent
+dnf install -y docker git
 systemctl enable --now docker
 
 mkdir -p /srv /var/log/course-site /srv/course-site-photos
@@ -34,8 +34,3 @@ docker run -d --name course-site --restart always -p 80:80 \
   -v /var/log/course-site:/var/log/nginx \
   -v /srv/course-site-photos:/usr/share/nginx/html/photos:ro \
   course-site
-
-# CloudWatch 代理程式：設定檔放本機
-cp /srv/course-site/aws/cloudwatch-agent.json /opt/aws/amazon-cloudwatch-agent/etc/course-site.json
-/opt/aws/amazon-cloudwatch-agent/bin/amazon-cloudwatch-agent-ctl -a fetch-config -m ec2 \
-  -c file:/opt/aws/amazon-cloudwatch-agent/etc/course-site.json -s
