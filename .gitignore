@@ -1,6 +1,4 @@
-# 照片放 S3，不進儲存庫
-site/photos/*
-!site/photos/.gitkeep
+# 範例照片給學員下載後上傳 S3；打包容器時由 .dockerignore 排除
 # 金鑰與本機設定
 .env
 *.pem
