@@ -24,7 +24,7 @@
       "reviews": [
         { "text": "Lab 很多，做完真的敢在公司動手。" }
       ],
-      "photos": ["photos/gcp-ace/class-01.jpg"]
+      "photos": ["photos/gcp-ace/class-01.jpg", "photos/gcp-ace/class-02.jpg"]
     }
   ]
 }
